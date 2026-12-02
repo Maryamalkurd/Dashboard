@@ -10,7 +10,7 @@ createRoot(document.getElementById('root')).render(
   <StrictMode>
     <SettingsProvider>
       <DataProvider>
-        <BrowserRouter>
+        <BrowserRouter basename="/Dashboard">
           <App />
         </BrowserRouter>
       </DataProvider>

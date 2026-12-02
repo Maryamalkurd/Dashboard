@@ -74,9 +74,3 @@ src/
   styles/     index.css  (tokens for light/dark, logical properties for RTL)
 ```
 
-## Next steps
-
-- Replace `src/data/mock.js` and the `DataContext` actions with real API calls
-  (TanStack Query is a good fit).
-- Add authentication and move "Alex Morgan" in the header to a user context.
-- Build out the "coming soon" sections.
